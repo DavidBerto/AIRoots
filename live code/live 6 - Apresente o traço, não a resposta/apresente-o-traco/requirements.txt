@@ -1,0 +1,7 @@
+# AI Roots · Apresente o traço, não a resposta (série de agentes)
+# Testado com Python 3.13.18 em ambiente limpo, em 22/11/2026
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+# Só para rodar com o modelo real (BACKEND = "anthropic"), instale também o SDK:
+# pip install anthropic

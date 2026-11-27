@@ -1,0 +1,6 @@
+# Guardrails do agente: o que o prompt pede e o que o código garante (live AI Roots)
+# Testado com Python 3.13.18
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+anthropic==2.9.0
